@@ -2,6 +2,14 @@
 
 <picture><source media="(max-width: 600px) and (pointer: coarse)" srcset="assets/phone/metrics.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg"><img src="assets/metrics-light.svg" width="100%" alt="50+ analyzers integrated, 12+ diagnostic brands, 10+ Odoo modules delivered, 2+ years at CareTech"></picture>
 
+### Products
+
+I also build voice products for Uzbek and Russian. Synora Call Insights is my own work, from the design to the server. Synora-AI I build with a small team: the backend, the website and the releases. The code is private, both sites are open.
+
+<a href="https://synora-ai.uz/"><picture><source media="(max-width: 600px) and (pointer: coarse)" srcset="assets/phone/products/synora-ai.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/products/synora-ai-dark.svg"><img src="assets/products/synora-ai-light.svg" width="100%" alt="Synora-AI, synora-ai.uz. Speech to text, natural voices and voice agents that speak Uzbek and Russian."></picture></a>
+
+<a href="https://callmetrics.synora-ai.uz/en"><picture><source media="(max-width: 600px) and (pointer: coarse)" srcset="assets/phone/products/call-insights.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/products/call-insights-dark.svg"><img src="assets/products/call-insights-light.svg" width="100%" alt="Synora Call Insights, callmetrics.synora-ai.uz. Listens to every call of a contact center, writes it down and scores the operator."></picture></a>
+
 ### What I do
 
 At CareTech I build the integration layer of a Hospital Information System. Laboratory analyzers from Roche, Sysmex, Abbott, Mindray, Snibe and others speak their own ASTM and HL7 dialects; my middleware parses them, validates the results and delivers them to the LIS in real time, so nobody retypes lab results by hand.
